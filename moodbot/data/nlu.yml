@@ -1,0 +1,133 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+    - hallo
+    - guten tag
+    - guten abend
+    - tag
+    - was geht?
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+    - auf wiedersehen
+    - tschüss
+
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - ja
+    - auf jeden fall
+    - natürlich
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - nein
+    - auf keinen fall
+    - natürlich nicht
+    - leider nein
+
+- intent: mood_great
+  examples: |
+    - happy
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - i am fine
+    - fine
+    - so good
+    - so perfect
+    - mir geht es gut
+    - mir geht es sehr gut
+    - sehr gut 
+    - gut
+    - ich bin glücklich
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+    - ich bin traurig
+    - mir geht es schecht 
+    - leider nicht so gut
+    - sehr schlecht
+    - schlecht
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - bist du ein bot?
+    - bist du ein mensch?
+    - rede ich mit einem bot?
+    - rede ich mit einem menschen?
+
+- intent: tell_name
+  examples: |
+    - I am [Nico](name)
+    - Call me [Niklas](name)
+    - It's [Sarah](name)
+    - I'm [Christian](name) 
+    - Mein Name ist [Alexander](name)
+    - Ich heiße [Tom](name)
+    - Nenn mich [Max](name)

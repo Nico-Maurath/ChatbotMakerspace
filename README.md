@@ -21,30 +21,35 @@ To start the Rasa server, use the following command:
    ```rasa run --port 5005 --cors "*"```
 
 #### Using Chatroom.html
-The following HTML code is a basic setup for a chatbot interface. Replace https://your-codespace-url-5005.preview.app.github.dev with the appropriate URL for your Codespace.
+The following HTML code is a basic setup for a chatbot interface. Replace https://nico-maurath.github.io/kic_chatroom.github.io/with the appropriate URL for your Codespace.
 ```
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <link rel="stylesheet" href="https://cdn.statically.io/gh/weberi/chatroom/master/dist/Chatroom.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.statically.io/gh/weberi/chatroom/master/index.css">
-    <link rel="stylesheet" type="text/css" href="https://cdn.statically.io/gh/weberi/chatroom/master/themes/theme2.css" />
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Chatroom</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/weberi/chatroom@master/dist/Chatroom.css" />
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/weberi/chatroom@master/index.css">
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/weberi/chatroom@master/themes/theme2.css" />
 </head>
+
 <body>
-    <div class="chat-container"></div>
-    <script src="https://cdn.statically.io/gh/weberi/chatroom/master/dist/Chatroom.js"></script>
-    <script type="text/javascript">
-    var chatroom = new window.Chatroom({
-        host: "https://your-codespace-url-5005.preview.app.github.dev",   
-        title: "Chat with a bot",
-        container: document.querySelector(".chat-container"),
-        welcomeMessage: "Nice to meet you.",
-        speechRecognition: "en-US",
-        voiceLang: "en-US"
-    });
-    chatroom.openChat();
-    </script>
+   <div class="chat-container"></div>
+   <script src="https://cdn.jsdelivr.net/gh/weberi/chatroom@master/dist/Chatroom.js"></script>
+   <script type="text/javascript">
+      var chatroom = new window.Chatroom({
+          host: "https://ideal-space-zebra-x56gwv9pg557c54x-5005.app.github.dev",
+          title: "Chat with a bot",
+          container: document.querySelector(".chat-container"),
+          welcomeMessage: "Nice to meet you.",
+          speechRecognition: "en-US",
+          voiceLang: "en-US"
+      });
+      chatroom.openChat();
+   </script>
 </body>
+
 </html>
 ```
